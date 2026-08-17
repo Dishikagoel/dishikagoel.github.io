@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dishika Goel</title>
+<meta name="description" content="Dishika Goel - software engineer and researcher. M.S. in Computer Science at Columbia University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='10' y='10' width='35' height='35' fill='%231B4B7A'/><rect x='55' y='55' width='35' height='35' fill='%231B4B7A'/><rect x='55' y='10' width='35' height='35' fill='%236CACE4'/></svg>">
+</head>
+<body>
+
+<header class="site-head">
+  <a class="wordmark" href="#top">d.goel</a>
+  <nav aria-label="Sections">
+    <a href="#research">Research</a>
+    <a href="#engineering">Engineering</a>
+    <a href="#projects">Projects</a>
+    <a href="#teaching">Teaching</a>
+    <a class="nav-cv" href="Dishika_Goel_CV.pdf">Resume</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hello">Hi, I'm</p>
+      <h1>Dishika<br>Goel</h1>
+      <p class="thesis">Software engineer studying how large systems hold together - and how they fall apart.</p>
+      <p class="sub">
+        M.S. in Computer Science at <strong>Columbia University</strong>.
+        Previously: founder of Clarke, software architecture research at Drexel,
+        and engineering co-ops at Vanguard, Amazon Robotics, and SIG.
+      </p>
+      <div class="hero-links">
+        <a class="btn" href="Dishika_Goel_CV.pdf">Download resume</a>
+        <a class="quiet" href="mailto:dg3600@columbia.edu">dg3600@columbia.edu</a>
+      </div>
+    </div>
+
+    <figure class="dsm" aria-labelledby="dsm-caption">
+      <div class="dsm-grid" role="img" aria-label="A design structure matrix relating four areas: research, engineering, teaching, and projects.">
+        <!-- column labels -->
+        <span class="lbl"></span>
+        <span class="lbl">R</span><span class="lbl">E</span><span class="lbl">T</span><span class="lbl">P</span>
+        <!-- row R -->
+        <span class="lbl">R</span>
+        <button class="cell diag" data-note="Research - software architecture &amp; symbolic computation" data-goto="research"></button>
+        <button class="cell link" data-note="R × E - evaluating AI-generated code for software decomposition"></button>
+        <button class="cell link" data-note="R × T - from STAR Scholar to mentoring first-years into research"></button>
+        <span class="cell empty"></span>
+        <!-- row E -->
+        <span class="lbl">E</span>
+        <span class="cell empty"></span>
+        <button class="cell diag" data-note="Engineering - a startup, fintech, robotics, trading infrastructure" data-goto="engineering"></button>
+        <span class="cell empty"></span>
+        <button class="cell link" data-note="E × P - a Vanguard co-op that became a senior design project"></button>
+        <!-- row T -->
+        <span class="lbl">T</span>
+        <span class="cell empty"></span>
+        <span class="cell empty"></span>
+        <button class="cell diag" data-note="Teaching - three years of TA, mentoring &amp; residence life" data-goto="teaching"></button>
+        <span class="cell empty"></span>
+        <!-- row P -->
+        <span class="lbl">P</span>
+        <span class="cell empty"></span>
+        <span class="cell empty"></span>
+        <span class="cell empty"></span>
+        <button class="cell diag" data-note="Projects - invoice automation, chatbots, health ML" data-goto="projects"></button>
+      </div>
+      <figcaption id="dsm-caption">
+        <span class="cap-fixed">A design structure matrix of this page.</span>
+        <span class="cap-live">Hover a cell - filled cells are real dependencies.</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- ============ RESEARCH ============ -->
+  <section class="block" id="research">
+    <h2><span class="tag">R</span>Research</h2>
+    <p class="lede">
+      My research asks how software architecture decays over time, and whether we can
+      detect - or automate our way out of - structural design problems.
+    </p>
+
+    <article class="entry">
+      <header>
+        <h3>Software Engineering Research Assistant</h3>
+        <p class="meta"><span>Drexel University · Advisor: Dr.&nbsp;Yuanfang Cai</span><span class="when">Aug 2023 - Jun 2026</span></p>
+      </header>
+      <ul>
+        <li>Researched software architecture analysis and design structure matrices (DSM), detecting structural and evolutionary design problems.</li>
+        <li>Ran an empirical study of Diecide for software decomposition, exploring automation of the decomposition process with AI-generated code.</li>
+        <li>Rebuilt the DV8 software documentation as a Markdown knowledge base with tutorials, diagrams, and analysis workflows.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <header>
+        <h3>STAR Scholar</h3>
+        <p class="meta"><span>Drexel University · Advisor: Prof.&nbsp;Mark Boady</span><span class="when">Jun 2021 - Aug 2021</span></p>
+      </header>
+      <ul>
+        <li>Selected among the top 6% of freshmen for Drexel's STAR Scholars program; 350 hours of mentored research on symbolic computation for boundary-variation problems.</li>
+        <li>Built an algebraic simplification system in Racket computing higher-order derivatives for the Laplace–Dirichlet eigenvalue problem via recursive symbolic rules.</li>
+        <li>Presented the work as a poster at the Stanford Research Conference 2022.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ============ ENGINEERING ============ -->
+  <section class="block" id="engineering">
+    <h2><span class="tag">E</span>Engineering</h2>
+
+    <article class="entry">
+      <header>
+        <h3>Clarke</h3>
+        <p class="meta"><span>Founder · Fit intelligence for online fashion brands</span><span class="when">Sep 2025 - Jun 2026</span></p>
+      </header>
+      <ul>
+        <li>Took Clarke from prototype to production across three codebases, shipping a Shopify app, embeddable storefront widgets, and merchant dashboards in TypeScript and React.</li>
+        <li>Designed and built the Python fit engine behind Clarke's size recommendations, modeling garment zones and fabric stretch.</li>
+        <li>Owned AWS infrastructure end to end, running Dockerized services on EC2 and Amplify deployments backed by managed Postgres, with CI/CD pipelines that kept release cycles fast as the product evolved.</li>
+        <li>Made the product AI-native with a conversational shopping assistant that guides customers to the right size and AI tooling that automated data-heavy internal workflows.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <header>
+        <h3>The Vanguard Group</h3>
+        <p class="meta"><span>Fintech Engineer Co-op · Investment Management Fintech Strategies</span><span class="when">Sep 2023 - Mar 2024</span></p>
+      </header>
+      <ul>
+        <li>Designed and deployed a scalable AWS ETL pipeline for financial data, eliminating manual processes and saving 250+ engineering hours annually.</li>
+        <li>Optimized real-time data pipelines behind a generative-AI financial analysis platform, improving market prediction accuracy by 30% for S&amp;P&nbsp;500 and global equities.</li>
+        <li>Automated a CI/CD pipeline with infrastructure as code - 80% faster deployments, 20% lower cloud costs.</li>
+        <li>Built an index-rebalancing dashboard in Python and Pandas, improving trade execution accuracy by 35%.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <header>
+        <h3>Amazon Robotics</h3>
+        <p class="meta"><span>Software Engineer Co-op · Scanless Technology</span><span class="when">Sep 2022 - Mar 2023</span></p>
+      </header>
+      <ul>
+        <li>Integrated TensorFlow RC3D+KNN models into an AWS SageMaker and Lambda ML infrastructure, projected to save $5M annually on warehouse stow predictions.</li>
+        <li>Deployed an end-to-end ML pipeline with live production evaluation - 12+ metrics published to DynamoDB and analyzed in CloudWatch.</li>
+        <li>Worked with data scientists to validate model outputs against real warehouse automation workflows.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <header>
+        <h3>Susquehanna International Group</h3>
+        <p class="meta"><span>Software Engineer Co-op · Automated Testing, Options Trading</span><span class="when">Sep 2021 - Mar 2022</span></p>
+      </header>
+      <ul>
+        <li>Built a chatbot that alerted teams when internal options-trading software passed automated tests and was ready to deploy.</li>
+        <li>Investigated automated test results across 3+ teams to head off production outages.</li>
+        <li>Wrote a Python automation tool to keep testing configs aligned with production, eliminating manual maintenance.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="block" id="projects">
+    <h2><span class="tag">P</span>Projects</h2>
+
+    <article class="entry">
+      <header>
+        <h3>DegaFlow</h3>
+        <p class="meta"><span>One platform for independent gas stations and convenience stores</span><span class="when">2026 - present</span></p>
+      </header>
+      <ul>
+        <li>Conducted UX research and in-person interviews with convenience store owners to understand how independent stores manage vendors, invoices, and inventory, and turned those findings into the product roadmap.</li>
+        <li>Designed and built the first workflow, invoice ingestion, as a serverless AWS pipeline that moves uploads through S3, Step Functions, and Lambda and uses LLMs to extract structured line items into Postgres.</li>
+        <li>Brought the platform to a working end-to-end state, with a Next.js dashboard covering vendors, products, and invoices backed by the live extraction pipeline.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <header>
+        <h3>AskVanguard - AI-driven financial support chatbot</h3>
+        <p class="meta"><span>Senior design project, sponsored by Vanguard</span><span class="when">Sep 2024 - Jun 2025</span></p>
+      </header>
+      <ul>
+        <li>Three-agent system (RAG, navigation, financial advisor) built with OpenAI models and LangChain for realistic financial support conversations.</li>
+        <li>FastAPI backend on AWS EC2 + Elastic Beanstalk with a PostgreSQL-backed knowledge base for retrieval-augmented generation.</li>
+        <li>React frontend with real-time interaction on a mock financial dashboard.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <header>
+        <h3>MEDDIBIA - chat-based health prediction</h3>
+        <p class="meta"><span>Philly Codefest 2023 · Collaborative Team Award</span><span class="when">2023</span></p>
+      </header>
+      <ul>
+        <li>Cross-platform Flutter app using ML models to predict diseases and skin conditions from user-reported symptoms and photos.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ============ TEACHING ============ -->
+  <section class="block" id="teaching">
+    <h2><span class="tag">T</span>Teaching &amp; Leadership</h2>
+    <p class="lede">
+      Three years of explaining hard things simply - the best debugging practice there is.
+    </p>
+
+    <article class="entry">
+      <header>
+        <h3>Teaching Assistant, College of Computing &amp; Informatics</h3>
+        <p class="meta"><span>Drexel University</span><span class="when">Sep 2022 - Jun 2025</span></p>
+      </header>
+      <ul>
+        <li>Weekly office hours for 100+ students across Java, Python, C, and Bash courses - debugging support, conceptual clarification, and grading with detailed feedback.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <header>
+        <h3>Senior Peer Mentor, College of Computing &amp; Informatics</h3>
+        <p class="meta"><span>Drexel University</span><span class="when">Mar 2022 - Jun 2025</span></p>
+      </header>
+      <ul>
+        <li>Led workshops on co-ops, research involvement, and the CS curriculum for first-year students; ran a weekly transition course with one-on-one check-ins.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <header>
+        <h3>Resident Assistant, Housing &amp; Residence Life</h3>
+        <p class="meta"><span>Drexel University</span><span class="when">Mar 2022 - Jun 2025</span></p>
+      </header>
+      <ul>
+        <li>Supported 40+ residents through academic and personal transitions; handled conflicts, emergencies, and community-building across the floor.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ============ RESUME / CONTACT ============ -->
+  <section class="block outro" id="resume">
+    <h2><span class="tag">CV</span>Resume &amp; Contact</h2>
+    <p class="lede">
+      I'm at Columbia for my M.S. in Computer Science and open to internship and
+      full-time conversations in software engineering and ML.
+    </p>
+    <div class="outro-actions">
+      <a class="btn" href="Dishika_Goel_CV.pdf">Download resume (PDF)</a>
+      <a class="quiet" href="mailto:dg3600@columbia.edu">dg3600@columbia.edu</a>
+      <a class="quiet" href="https://www.linkedin.com/in/dishika-goel" rel="noopener">LinkedIn</a>
+      <a class="quiet" href="https://github.com/Dishikagoel" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <span>© 2026 Dishika Goel</span>
+  <span class="foot-note">Set in Instrument Serif &amp; Public Sans.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
